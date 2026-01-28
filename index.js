@@ -37,3 +37,7 @@ function sendAmount(a){
   console.log("You  have not sufficient balance");
   
 }
+
+
+
+console.log("Second features of payment");
