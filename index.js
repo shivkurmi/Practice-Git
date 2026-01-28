@@ -23,3 +23,23 @@ console.log(a+b);
 
  console.log("This is computer ");
  
+ console.log("Payment features are added.");
+ 
+let amount =3000;
+function checkAmount(){
+  return amount;
+}
+ 
+function sendAmount(a){
+  if(amount >a){
+    amount -=a;
+    console.log("Amount sended successfully "+a)
+    return ;
+  }
+  console.log("You  have not sufficient balance");
+  
+}
+
+
+
+console.log("Second features of payment");
