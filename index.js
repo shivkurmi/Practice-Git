@@ -20,3 +20,6 @@ console.log(a+b);
  }
 
  const value= await main();
+
+ console.log("This is computer ");
+ 
